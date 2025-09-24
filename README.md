@@ -13,3 +13,6 @@ Detecta obstáculos à frente.
 Desvia automaticamente para evitar colisões.
 
 Possível expansão futura com mais sensores ou funcionalidades.
+
+## autores
+Eduardo mantovani, victor gabriel, enzo becker, ezequiel soares, daniele lima
